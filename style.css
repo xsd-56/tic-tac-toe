@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(102, 102, 102);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Заголовок */
+#status {
+  color: white;
+  margin-top: 10%;
+  margin-bottom: 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+/* Контейнер игры */
+.game-container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 0;
+  margin-bottom: 20px;
+}
+
+/* Стили для ячеек */
+.cell {
+  font-size: 2rem;
+  border: 2px solid black;
+  background-color: rgb(255, 171, 171);
+  cursor: pointer;
+  outline: none;
+}
+
+/* Отдельные кнопки */
+.buttons-container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cell1 {
+  width: 100px;
+  height: 40px;
+  font-size: 14px;
+  background-color: #ffdada;
+  border: 2px solid black;
+  cursor: pointer;
+}
